@@ -1,0 +1,24 @@
+# 统一用 LF 存放文本文件，避免 Windows 与 macOS 之间反复出现整文件改动
+* text=auto eol=lf
+
+*.cs        text eol=lf diff=csharp
+*.md        text eol=lf
+*.html      text eol=lf
+*.css       text eol=lf
+*.json      text eol=lf
+*.shader    text eol=lf
+*.meta      text eol=lf
+
+# 二进制文件不做换行转换
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.mp4       binary
+*.mov       binary
+*.zip       binary
+
+# 如果决定用 Git LFS 管理视频，先执行：
+#   git lfs install
+#   git lfs track "*.mp4"
+# 这两步会自动往本文件末尾追加 LFS 规则，不需要手工改这里。

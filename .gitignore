@@ -1,0 +1,48 @@
+# ---------- Unity ----------
+# 用不带前导斜杠的写法，保证 unity/ 子目录里的同名文件夹也被忽略
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Unity 自动生成的工程文件
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity 崩溃日志
+sysinfo.txt
+crashlytics-build.properties
+
+# ---------- 前端演示 ----------
+node_modules/
+package-lock.json
+
+# ---------- 系统与编辑器 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# 工作区内部数据，不随仓库发布
+.workbuddy/
+
+# 本地打包产物（GitHub 本身提供 Download ZIP，不必重复提交）
+脚本动画与物理交互_交付包.zip
